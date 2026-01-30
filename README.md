@@ -7,7 +7,7 @@ Legacy legal code translations and general support issues
 
 You can open an [issue][support] or see [Contact | Creative Commons][contact].
 
-[support]: https://github.com/creativecommons/creativecommons.org/issues
+[support]: https://github.com/creativecommons/creativecommons.org/issued 
 [contact]: https://creativecommons.org/about/contact/
 
 
